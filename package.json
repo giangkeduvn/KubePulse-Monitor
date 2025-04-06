@@ -1,0 +1,10 @@
+{
+  "name": "kubepulse-monitor",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Kubernetes pod health and resource saturation exporter for Prometheus",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --test dist/*.test.js"
+  }
+}
