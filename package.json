@@ -1,6 +1,6 @@
 {
   "name": "kubepulse-monitor",
-  "version": "0.5.0",
+  "version": "0.6.1",
   "type": "module",
   "description": "Kubernetes pod health and resource saturation exporter for Prometheus",
   "scripts": {
